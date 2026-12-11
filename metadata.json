@@ -1,0 +1,6 @@
+{
+  "name": "Onde",
+  "description": "Plateforme de communication communautaire en temps réel : serveurs, salons textuels, salons vocaux WebRTC et messages directs.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
